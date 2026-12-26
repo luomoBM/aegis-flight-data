@@ -1,0 +1,16 @@
+{
+  "version": "v0.36.0",
+  "total_unlocked_suits": 27,
+  "attribution": "AEGIS by Mnilax (AEGIS Attribution License 1.0). Independent data reference; not affiliated with Marvel, Disney, or EA.",
+  "hangar_url": "https://aegisgame.fun/suits",
+  "standout_suits": [
+    {"id": 1, "name": "Titan", "role": "Balanced", "top_boost_kmh": 367, "cruise_kmh": 126, "damage_mult": 1.00, "boost_sec": 6.1, "notes": "Baseline red-gold armor; steady handling for Invasion and launches."},
+    {"id": 21, "name": "Comet", "role": "Fastest", "top_boost_kmh": 626, "cruise_kmh": 158, "damage_mult": 0.79, "boost_sec": 4.0, "notes": "Top boost speed (626 km/h); built for Gate Run records."},
+    {"id": 19, "name": "Kestrel", "role": "Top cruise", "top_boost_kmh": 486, "cruise_kmh": 176, "damage_mult": 0.81, "boost_sec": 7.3, "notes": "Fastest unboosted cruise speed (176 km/h)."},
+    {"id": 13, "name": "Atlas", "role": "Max dmg", "top_boost_kmh": 295, "cruise_kmh": 110, "damage_mult": 1.55, "boost_sec": 7.1, "notes": "Highest demolition multiplier (1.55x)."},
+    {"id": 15, "name": "Fathom", "role": "Longest boost", "top_boost_kmh": 392, "cruise_kmh": 133, "damage_mult": 0.93, "boost_sec": 12.3, "notes": "Twin dorsal tanks deliver 12.3s uninterrupted boost."},
+    {"id": 17, "name": "Citadel", "role": "Melee", "top_boost_kmh": 346, "cruise_kmh": 104, "damage_mult": 1.48, "boost_sec": 7.0, "notes": "Power gauntlets add +35% melee damage and 91% frontal guard mitigation."},
+    {"id": 26, "name": "Seraph", "role": "Glide 0.93", "top_boost_kmh": 508, "cruise_kmh": 158, "damage_mult": 0.94, "boost_sec": 7.7, "notes": "Strongest wing-glide carry (0.93); coast long distances with zero boost drain."},
+    {"id": 27, "name": "Barrage", "role": "Weapons", "top_boost_kmh": 364, "cruise_kmh": 115, "damage_mult": 1.14, "boost_sec": 5.6, "notes": "Replaces LMB/RMB with arcing AoE wrist grenades and a shoulder rotary cannon."}
+  ]
+}

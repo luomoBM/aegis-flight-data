@@ -1,0 +1,36 @@
+{
+  "version": "v0.36.0",
+  "build_size_mib": 18.86,
+  "engine": "Three.js / WebGL 2 single-file HTML build",
+  "controls_url": "https://aegisgame.fun/how-to-play",
+  "daily_url": "https://aegisgame.fun/daily",
+  "mobile_url": "https://aegisgame.fun/mobile",
+  "download_facts_url": "https://aegisgame.fun/download",
+  "similar_games_url": "https://aegisgame.fun/games-like-aegis",
+  "flight_mechanics": {
+    "aegis_tower_deck_m": 176,
+    "launch_spire_m": 73,
+    "catapult_hold_s": 0.43,
+    "air_brake_threshold_kmh": 140,
+    "freefall_terminal_ms": 68,
+    "boost_recovery_lock_pct": 28,
+    "hard_ceiling_m": 559,
+    "invasion_rift_m": 535,
+    "meridian_carrier_m": 400
+  },
+  "tricks": [
+    {"name": "Vertical loop", "state": "Open sky", "duration_s": 2.44, "notes": "Start below 523 m with ~65 m clearance."},
+    {"name": "Barrel roll", "keybind": "Shift+steer or double-tap A/D", "duration_s": 0.65, "notes": "Double-tap window 0.325 s."},
+    {"name": "Corkscrew", "keybind": "A+V or D+V", "duration_s": 0.984, "notes": "Needs ~12 m lateral clearance."},
+    {"name": "Flux Tether", "range_m": "5-155", "speed_ms": 92, "notes": "Grapple skyscrapers and release early for a tangential slingshot."}
+  ],
+  "mobile_presets": {
+    "android_chrome": {"controls": "auto (pointer: coarse)", "fullscreen": "native landscape fullscreen", "graphics": "Medium + Adaptive Resolution"},
+    "ios_safari": {"controls": "auto (pointer: coarse)", "fullscreen": "1-tap full-viewport mode + safe-area padding", "pwa": "Share -> Add to Home Screen", "graphics": "Medium + Adaptive Resolution"}
+  },
+  "sample_sorties": [
+    {"code": "SORTIE-01", "name": "Supersonic Gate Sprint", "suit": "#21 Comet", "mode": "Gate Run", "par_s": 90, "objective": "Clear all 17 Gate Run checkpoints under 90s using Alt Drift and Air Dash."},
+    {"code": "SORTIE-02", "name": "Meridian Rotor Drop", "suit": "#27 Barrage", "mode": "Free Flight", "par_s": 75, "objective": "Warp to the 400 m Meridian sky carrier and destroy 2 same-side rotors."},
+    {"code": "SORTIE-03", "name": "East Spillway Breach", "suit": "#13 Atlas", "mode": "Free Flight", "par_s": 90, "objective": "Fly northeast (x=858, z=-1116) and fracture the 18-span flood dam."}
+  ]
+}
